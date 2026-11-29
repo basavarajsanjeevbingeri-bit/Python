@@ -34,5 +34,5 @@ for i in phone_ledger:
     print(phone_ledger[i])   # only values 
     
     
-for i in phone_ledger.items():
-    print(i)
+for i in phone_ledger.items():  # key and values one by one 
+    print(i)                   
